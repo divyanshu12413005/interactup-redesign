@@ -11,7 +11,7 @@
 
 - **Live Website (Vercel):** https://interactup-redesign.vercel.app/
 - **Submission Source Code (GitHub):** https://github.com/sanketlandge767-rgb/interactup-redesign
-- **Walkthrough Video:** https://drive.google.com/file/d/1M6lcPzZ5ufojFPI8_ioXQDQpERNxmpo4/view?usp=sharing
+- **Google Drive Folder (Walkthrough Video):** https://drive.google.com/drive/folders/1Uh_Endw9AtZmUyQNgR6p2Y2uNuMLatfu?usp=sharing
 
 ---
 
